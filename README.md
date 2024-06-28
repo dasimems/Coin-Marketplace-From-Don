@@ -113,7 +113,7 @@ $ npm run
 There are some things to be done in the project:
  - Add any Phantom wallet excluding MetaMask to your project.
  - Modify frontend calls to the blockchain's buy and sell functions.
- - error handling.
+ - Error handling.
  - Implement an NFT card function that reflects actual price information coming from the blockchain.
 
 
