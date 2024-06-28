@@ -111,10 +111,11 @@ $ npm run
 ## TODO
 
 There are some things to be done in the project:
-  - Beside the Metamask, add the Fantom wallet to the project;
-  - Revise front-end call to the buy and sell functions on the blockchain;
-  - Error handling;
-  - NFT cards to reflect the true information of price coming from the blockchain.
+ - Add any Phantom wallet excluding MetaMask to your project.
+ - Modify frontend calls to the blockchain's buy and sell functions.
+ - error handling;
+ - Implement an NFT card function that reflects actual price information coming from the blockchain.
+
 
 <a id='license'/>
 
