@@ -15,7 +15,6 @@
 # Summary
 
 - [About](#about)
-- [Preview](#preview)
 - [Architecture and Client-side Flow](#architecture)
 - [Built with](#technologies)
 - [How to Use](#how-to-use)
@@ -26,7 +25,7 @@
 
 ## :information_source: About
 
-Galerie is a NFT Marketplace that enables the creation, sale, and purchase of digital art as NFTs.
+Mythik is an NFT Marketplace that enables the creation, sale, and purchase of digital art as NFTs.
 
 
 <a id='preview'/>
