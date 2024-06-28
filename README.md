@@ -30,8 +30,10 @@ Mythik is an NFT Marketplace that enables the creation, sale, and purchase of di
 
 <a id='preview' />
 
+## Preview
+
 <p align="center">
-  <img alt="landpage" src="https://github.com/AlexiaYuriko24/Coin-Marketplace/blob/main/src/img/frontend%20Arch.png">
+  <img alt="landpage" src="https://github.com/AlexiaYuriko24/Coin-Marketplace/blob/main/src/img/Demo_platform.png">
 <p />
 
 
