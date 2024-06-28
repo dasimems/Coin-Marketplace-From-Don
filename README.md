@@ -37,7 +37,6 @@ Mythik is an NFT Marketplace that enables the creation, sale, and purchase of di
   <img alt="landpage" src="https://github.com/AlexiaYuriko24/Coin-Marketplace/blob/main/src/img/Demo_platform.png">
 <p />
 
-
 <a id='architecture' />
 
 ## Architecture of the Project
@@ -45,7 +44,6 @@ Mythik is an NFT Marketplace that enables the creation, sale, and purchase of di
 <p align="center">
   <img alt="Frontend-Flow" src="https://github.com/AlexiaYuriko24/Coin-Marketplace/blob/main/src/img/frontend%20Arch.png">
 <p />
-
 <p align="center">
   <img alt="Backend-Flow" src="https://github.com/AlexiaYuriko24/Coin-Marketplace/blob/main/src/img/backend_Arch.png">
 <p />
@@ -54,15 +52,14 @@ Mythik is an NFT Marketplace that enables the creation, sale, and purchase of di
 
 ## Feature
 
--[Opportunity to create the Wish List of NFT and NFT collections] <br>
--[Opportunity to swap NFT collections (Multichain)] <br>
--[Opportunity to create counteroffers for the current propositions] <br>
--[Swapping opportunities for searching and filtering] <br>
--[Opportunity to add tokens to the swapping deals] <br>
--[Opportunity for the automatic matching with other NFTs on NFT marketplaces] <br>
--[Support of other standards (ERC20, ERC1155)] <br>
--[A notification system based on EPNS]
-
+- [Opportunity to create the Wish List of NFT and NFT collections] <br>
+- [Opportunity to swap NFT collections (Multichain)] <br>
+- [Opportunity to create counteroffers for the current propositions] <br>
+- [Swapping opportunities for searching and filtering] <br>
+- [Opportunity to add tokens to the swapping deals] <br>
+- [Opportunity for the automatic matching with other NFTs on NFT marketplaces] <br>
+- [Support of other standards (ERC20, ERC1155)] <br>
+- [A notification system based on EPNS]
 
 <a id='technologies'/>
 
@@ -83,7 +80,6 @@ This platform was developed with the following technologies:
   - [Solidity](https://docs.soliditylang.org/)
   - [Truffle](https://www.trufflesuite.com/)
   - [Ganache](https://www.trufflesuite.com/ganache)
-
 
 <a id='how-to-run'/>
 
