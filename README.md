@@ -29,14 +29,14 @@ Mythik is an NFT Marketplace that enables the creation, sale, and purchase of di
 
 <a id='architecture' />
 
-## :information_source: Architecture and Client-side Flow
+## Architecture and Client-side Flow
 
 <p align="center">
   <img alt="Frontend-Flow" src="https://github.com/AlexiaYuriko24/Coin-Marketplace/blob/main/src/img/frontend%20Arch.png">
 <p />
 
 <p align="center">
-  <img alt="Backend-Flow" src="https://res.cloudinary.com/nataliebravo/image/upload/v1626701440/NFT/arquitechure_hunzuw.png">
+  <img alt="Backend-Flow" src="https://github.com/AlexiaYuriko24/Coin-Marketplace/blob/main/src/img/backend_Arch.png">
 <p />
 
 
