@@ -54,14 +54,14 @@ Mythik is an NFT Marketplace that enables the creation, sale, and purchase of di
 
 ## Feature
 
-Opportunity to create the Wish List of NFT and NFT collections <br>
-Opportunity to swap NFT collections (Multichain) <br>
-Opportunity to create counteroffers for the current propositions <br>
-Swapping opportunities for searching and filtering <br>
-Opportunity to add tokens to the swapping deals <br>
-Opportunity for the automatic matching with other NFTs on NFT marketplaces <br>
-Support of other standards (ERC20, ERC1155) <br>
-A notification system based on EPNS
+-[Opportunity to create the Wish List of NFT and NFT collections] <br>
+-[Opportunity to swap NFT collections (Multichain)] <br>
+-[Opportunity to create counteroffers for the current propositions] <br>
+-[Swapping opportunities for searching and filtering] <br>
+-[Opportunity to add tokens to the swapping deals] <br>
+-[Opportunity for the automatic matching with other NFTs on NFT marketplaces] <br>
+-[Support of other standards (ERC20, ERC1155)] <br>
+-[A notification system based on EPNS]
 
 
 <a id='technologies'/>
