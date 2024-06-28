@@ -1,5 +1,5 @@
 <h1 align=center>
-<img src="https://res.cloudinary.com/nataliebravo/image/upload/v1630406853/NFT/banner_npzzzz.png" />
+<img src="https://github.com/AlexiaYuriko24/Coin-Marketplace/blob/main/src/img/logo.png" />
 </h1>
 
 <div align="center">
