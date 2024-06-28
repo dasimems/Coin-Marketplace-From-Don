@@ -16,9 +16,9 @@
 
 - [About](#about)
 - [Preview](#preview)
-- [Architecture and Client-side Flow](#architecture)
-- [Built with](#technologies)
-- [How to Use](#how-to-use)
+- [Architecture of the Project](#architecture)
+- [Based On](#technologies)
+- [How to Run](#how-to-run)
 - [TODO](#todo)
 - [License](#license)
 
@@ -39,8 +39,7 @@ Mythik is an NFT Marketplace that enables the creation, sale, and purchase of di
 
 <a id='architecture' />
 
-## Architecture and Client-side Flow
-
+## Architecture of the Project
 <p align="center">
   <img alt="Frontend-Flow" src="https://github.com/AlexiaYuriko24/Coin-Marketplace/blob/main/src/img/frontend%20Arch.png">
 <p />
@@ -52,19 +51,18 @@ Mythik is an NFT Marketplace that enables the creation, sale, and purchase of di
 
 <a id='technologies'/>
 
-## :gear: Built With
+## Based On
 
-This project was developed with the following technologies:
+This platform was developed with the following technologies:
 
 #### **Frontend** <sub><sup>React + JavaScript</sup></sub>
   - [React](https://pt-br.reactjs.org/)
   - [Axios](https://github.com/axios/axios)
   - [Redux](https://redux.js.org/)
   - [Web3.js](https://web3js.readthedocs.io/en/v1.3.4/)
-  - [Material UI](https://material-ui.com/pt/)
 
 #### **Backend** <sub><sup>Express</sup></sub>
-  - [Express](https://expressjs.com/pt-br/)
+  - [Node](https://nodejs.org/en/download/prebuilt-installer/pt-br/)
  
 #### **Blockchain and Smart Contracts** <sub><sup>Solidity</sup></sub>
   - [Solidity](https://docs.soliditylang.org/)
@@ -72,37 +70,29 @@ This project was developed with the following technologies:
   - [Ganache](https://www.trufflesuite.com/ganache)
 
 
-<a id='how-to-use'/>
+<a id='how-to-run'/>
 
-## :joystick: How to Use
+##  How to Run
 
 ### Requirements
 
 To run the application you'll need:
 * [Git](https://git-scm.com)
 * [Node](https://nodejs.org/)
-* [Yarn](https://yarnpkg.com/) or [npm](https://www.npmjs.com/)
-* [Truffle](https://www.trufflesuite.com/)
-* [Ganache](https://www.trufflesuite.com/ganache)
 * Clone the repository:
-  * ```$ git clone https://github.com/BravoNatalie/NFT-Marketplace.git ```
-
+  * ```$ git clone https://github.com/AlexiaYuriko24/Coin-Marketplace.git ```
 
 Now go to project folder and run:
-
-
 ```bash
 $ cd NFT-Marketplace
 
 # npm install
 $ npm run
-
-
 ```
 
 <a id='todo'/>
 
-## :page_with_curl: TODO
+## TODO
 
 There are some things to be done in the project:
   - State persistence;
@@ -112,20 +102,8 @@ There are some things to be done in the project:
 
 <a id='license'/>
 
-## :page_with_curl: License
+## License
 
 This project is under the **MIT license**. See the [LICENSE](https://github.com/BravoNatalie/NFT-Marketplace/blob/master/LICENSE) for more information.
 
 
-## :mailbox_with_mail: Get in touch!
-
-<p align="center">
-<a href="https://www.linkedin.com/in/nataliebravo/" target="_blank" >
-  <img alt="Linkedin - Natalie Bravo" src="https://img.shields.io/badge/Linkedin--%23F8952D?style=social&logo=linkedin">
-</a>
-<a href="mailto:natalie.bravo@ice.ufjf.br" target="_blank" >
-  <img alt="Email - Natalie Bravo" src="https://img.shields.io/badge/Email--%23F8952D?style=social&logo=gmail">
-</a> 
-<br/>
-  Made with :coffee: and ❤️ by <b>Natalie Bravo</b>.
-<p/>
