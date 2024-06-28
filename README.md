@@ -27,9 +27,10 @@
 
 ## About
 
-Mythik is an Gaming NFT Marketplace that enables the creation, sale, and purchase of digital art as NFTs.
-Mythik aims to be the one-stop hub for game collectibles on Ethereum Smart Chain.
-It is able to list your ETH-based game NFTs on our marketplace and sell them off to other users.
+Mythik is a gaming NFT marketplace where you can create, sell, and purchase digital art as NFTs.
+This allows users to purchase game items as collectibles to use as weapons to complete tasks, or sell them to other users in-game and on other NFT marketplaces.
+Mythik aims to be a one-stop hub for gaming collectibles on the Ethereum Smart Chain.
+You can list your ETH-based game NFTs on our marketplace and sell them to other users.
 
 
 <a id='preview' />
