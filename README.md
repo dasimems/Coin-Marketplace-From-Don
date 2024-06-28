@@ -27,7 +27,10 @@
 
 ## About
 
-Mythik is an NFT Marketplace that enables the creation, sale, and purchase of digital art as NFTs.
+Mythik is an Gaming NFT Marketplace that enables the creation, sale, and purchase of digital art as NFTs.
+Mythik aims to be the one-stop hub for game collectibles on Ethereum Smart Chain.
+It is able to list your ETH-based game NFTs on our marketplace and sell them off to other users.
+
 
 <a id='preview' />
 
@@ -107,7 +110,7 @@ $ npm run
 ## TODO
 
 There are some things to be done in the project:
-  - State persistence;
+  - Beside the Metamask, add the Fantom wallet to the project;
   - Revise front-end call to the buy and sell functions on the blockchain;
   - Error handling;
   - NFT cards to reflect the true information of price coming from the blockchain.
