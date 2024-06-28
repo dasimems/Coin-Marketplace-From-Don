@@ -15,6 +15,7 @@
 # Summary
 
 - [About](#about)
+- [Preview](#preview)
 - [Architecture and Client-side Flow](#architecture)
 - [Built with](#technologies)
 - [How to Use](#how-to-use)
@@ -26,6 +27,13 @@
 ## About
 
 Mythik is an NFT Marketplace that enables the creation, sale, and purchase of digital art as NFTs.
+
+<a id='preview' />
+
+<p align="center">
+  <img alt="landpage" src="https://github.com/AlexiaYuriko24/Coin-Marketplace/blob/main/src/img/frontend%20Arch.png">
+<p />
+
 
 <a id='architecture' />
 
