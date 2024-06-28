@@ -23,20 +23,9 @@
 
 <a id='about'/>
 
-## :information_source: About
+## About
 
 Mythik is an NFT Marketplace that enables the creation, sale, and purchase of digital art as NFTs.
-
-
-<a id='preview'/>
-
-## :framed_picture: Preview
-
-Check out how it looks:
-
-<p align="center">
- <img alt="Homepage print"   src="https://res.cloudinary.com/nataliebravo/image/upload/v1630412771/NFT/galerie-homepage_kznhvx.png" >
-<p />
 
 <a id='architecture' />
 
