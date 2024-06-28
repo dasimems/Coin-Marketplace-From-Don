@@ -17,6 +17,7 @@
 - [About](#about)
 - [Preview](#preview)
 - [Architecture of the Project](#architecture)
+- [Features](#feature)
 - [Based On](#technologies)
 - [How to Run](#how-to-run)
 - [TODO](#todo)
@@ -40,6 +41,7 @@ Mythik is an NFT Marketplace that enables the creation, sale, and purchase of di
 <a id='architecture' />
 
 ## Architecture of the Project
+
 <p align="center">
   <img alt="Frontend-Flow" src="https://github.com/AlexiaYuriko24/Coin-Marketplace/blob/main/src/img/frontend%20Arch.png">
 <p />
@@ -47,6 +49,19 @@ Mythik is an NFT Marketplace that enables the creation, sale, and purchase of di
 <p align="center">
   <img alt="Backend-Flow" src="https://github.com/AlexiaYuriko24/Coin-Marketplace/blob/main/src/img/backend_Arch.png">
 <p />
+
+<a id='feature' />
+
+## Feature
+
+Opportunity to create the Wish List of NFT and NFT collections.
+Opportunity to swap NFT collections (Multichain)
+Opportunity to create counteroffers for the current propositions
+Swapping opportunities for searching and filtering
+Opportunity to add tokens to the swapping deals
+Opportunity for the automatic matching with other NFTs on NFT marketplaces
+Support of other standards (ERC20, ERC1155)
+A notification system based on EPNS
 
 
 <a id='technologies'/>
