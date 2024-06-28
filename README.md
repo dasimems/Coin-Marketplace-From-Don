@@ -116,6 +116,6 @@ There are some things to be done in the project:
 
 ## License
 
-This project is under the **MIT license**. See the [LICENSE](https://github.com/BravoNatalie/NFT-Marketplace/blob/master/LICENSE) for more information.
+This project is under the **MIT license**. See the [LICENSE](https://github.com/AlexiaYuriko24/Coin-Marketplace/blob/main/LICENCE) for more information.
 
 
